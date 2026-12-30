@@ -1,0 +1,19 @@
+{
+  "name": "bootron",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@12.31.0",
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint",
+    "e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.16"
+  }
+}
